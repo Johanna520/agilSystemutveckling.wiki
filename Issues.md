@@ -1,4 +1,4 @@
-## IssueName in Branching
+## Name in Branching
 
 sprint[number]/issue[number]-[yourName]
 
