@@ -1,7 +1,4 @@
 # Design for the website
-## Wireframes
-```
-```
 ## Colors
 ```
 Background - White
