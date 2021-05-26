@@ -48,3 +48,9 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
 
 ## Bug Repos
+
+Kan man återskapa buggen? 
+
+Print screen på felmeddelande (och kod?)
+
+Lösningsförslag
