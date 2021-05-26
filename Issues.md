@@ -2,15 +2,14 @@
 ## DoR
 Oberoende – allt som behövs finns beskrivet i kortet​
 
-Öppen – det ska inte vara helt uppenbart vad lösningen är​
-
-Värdeful – det ska vara tydligt vad värdet till kunden är ​
-
 Värderad – den ska vara estimerad ​
 
 Liten – det ska inte vara en utmaning som tar längre tid än en sprint​
 
 Testbar – det ska vara tydligt när den är avklarad så att den går att testa
+
+
+***
 
 ## DoD
 Status inne på GitHub är uppdaterad​
