@@ -1,6 +1,6 @@
 
 ## DoR
-Oberoende – allt som behövs finns beskrivet i kortet​
+Independent– everything needed is described in the card
 
 Värderad – den ska vara estimerad ​
 
