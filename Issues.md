@@ -47,7 +47,7 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 ***
 
 
-## Bug Repos
+## Bug Report
 
 Kan man återskapa buggen? 
 
