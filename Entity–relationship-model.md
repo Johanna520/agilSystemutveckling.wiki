@@ -1,4 +1,4 @@
-````
+```
 User {
 public string Firstname {get; set;}
 public list<Likes> likes {get; set;}
@@ -26,4 +26,4 @@ public string comment {get; set;}
 public User user {get; set;}
 public Hamburger Burger {get; set;}
 }
-````
+```
