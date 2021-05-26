@@ -5,11 +5,11 @@
 ```
 ## colors
 ```
-Background - white
+Background - White
 FontColor - Black
 FontColor:hover - #ef9015
 BackgroundFontColor:hover - Black
-Use Sandras icon
+Icon - Sandras Custom made
 ```
 ### Font
 ```
