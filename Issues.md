@@ -12,6 +12,7 @@ Testbar – det ska vara tydligt när den är avklarad så att den går att test
 ***
 
 ## DoD
+
 Status inne på GitHub är uppdaterad​
 
 Relevanta test (automatiska/manuella) skrivna och godkända (har gått genom ok)​
@@ -23,6 +24,9 @@ Genomgång (Review) av all kod/dokumentation klar​
 Är mergat till sprintbranchen​
 
 Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en kund
+
+***
+
 
 ## User Story
 ### Why?
