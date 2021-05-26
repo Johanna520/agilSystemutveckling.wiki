@@ -30,18 +30,19 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
 ## User Story
 
-## Title
-## Wireframe(om det behövs)
+ Title
 
-### Beksrivning av issue
+ Wireframe(om det behövs)
 
-### Koppling till andra issues
+ Beksrivning av issue
 
-###  Prioritering
+ Koppling till andra issues
 
-### Svårighetsgrad
+ Prioritering
 
-## Label
+ Svårighetsgrad
+
+ Label
 
 ***
 
