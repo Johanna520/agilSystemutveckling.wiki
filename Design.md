@@ -9,6 +9,7 @@ Icon - Sandras Custom made
 ```
 ### Font
 ```
-Quicksand
+"Quicksand"
 @import url('https://fonts.googleapis.com/css2?family=Quicksand&display=swap');
+font-family: "Quicksand", sans-serif;
 ```
