@@ -20,17 +20,18 @@ Testable – it should be clear when it is completed so that it can be tested
 
 ## DoD
 
-Status inne på GitHub är uppdaterad​
 
-Relevanta test (automatiska/manuella) skrivna och godkända (har gått genom ok)​
+ Status inside GitHub id updated​
 
-Relevant dokumentation producerad/uppdaterad​
+ Relevant test (automatic/manual) written and approved 
 
-Genomgång (Review) av all kod/dokumentation klar​
+ Relevant documentation produced/updated​
 
-Är mergat till sprintbranchen​
+ Reviewof all code/documentation done​
 
-Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en kund
+ Is mergat to sprintbranchen​
+
+ There is nothing left to do before it could, in theory, have been delivered to a customer
 
 ***
 
@@ -41,13 +42,13 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
  Wireframe(om det behövs)
 
- Beksrivning av issue
+ Description of issue
 
- Koppling till andra issues
+ Connections to other issues
 
- Prioritering
+ Prioritization
 
- Svårighetsgrad
+ Difficulty
 
  Label
 
@@ -56,12 +57,12 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
 ## Bug Report
 
-Koppling till issuen
+ Connections to issuen
 
-Beskrivning av bug
+ Description of bug
 
-Print screen på felmeddelande och kod?
+ Print screen on error message and code
 
-Lösningsförslag
+ Solution proposal
 
 ***
