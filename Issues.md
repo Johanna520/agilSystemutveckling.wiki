@@ -1,7 +1,9 @@
 ## IssueName in Branching
 
 sprint[number]/issue[number]-[yourName]
+
 ex.
+
 sprint#1/issue#32-Johanna
 
 ## DoR
