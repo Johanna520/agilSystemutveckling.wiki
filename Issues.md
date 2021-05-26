@@ -2,9 +2,9 @@
 ## DoR
 Independent– everything needed is described in the card
 
-Värderad – den ska vara estimerad ​
+Valued– it must be estimated
 
-Liten – det ska inte vara en utmaning som tar längre tid än en sprint​
+Small – det ska inte vara en utmaning som tar längre tid än en sprint​
 
 Testbar – det ska vara tydligt när den är avklarad så att den går att testa
 
@@ -29,10 +29,21 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
 
 ## User Story
-### Why?
 
-### How?
+## Title
+## Wireframe(om det behövs)
+
+### Beksrivning av issue
+
+### Koppling till andra issues
+
+###  Prioritering
 
 ### Svårighetsgrad
+
+## Label
+
+***
+
 
 ## Bug Repos
