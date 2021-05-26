@@ -4,9 +4,9 @@ Independent– everything needed is described in the card
 
 Valued– it must be estimated
 
-Small – det ska inte vara en utmaning som tar längre tid än en sprint​
+Small – it's not supposed to be a challenge that takes longer than a sprint
 
-Testbar – det ska vara tydligt när den är avklarad så att den går att testa
+Testable – it should be clear when it is completed so that it can be tested
 
 
 ***
