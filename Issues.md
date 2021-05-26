@@ -56,8 +56,12 @@ Det finns inget kvar att göra innan det i teorin hade kunnat levereras till en 
 
 ## Bug Report
 
-Kan man återskapa buggen? 
+Koppling till issuen
 
-Print screen på felmeddelande (och kod?)
+Beskrivning av bug
+
+Print screen på felmeddelande och kod?
 
 Lösningsförslag
+
+***
