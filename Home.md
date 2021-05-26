@@ -1,8 +1,8 @@
 # Design for the website
-## wireframe
+## Wireframes
 ```
 ```
-## colors
+## Colors
 ```
 Background - White
 FontColor - Black
