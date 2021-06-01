@@ -12,3 +12,5 @@
 ![](https://user-images.githubusercontent.com/70195874/118972343-c0612600-b970-11eb-9f7d-1634bc582912.png)
 ## Comments
 ![](https://user-images.githubusercontent.com/70195874/120291861-0e0c5580-c2c4-11eb-8cd5-e5fc306d7deb.png)
+## Like amount
+![](https://user-images.githubusercontent.com/70195874/120317720-48372080-c2df-11eb-884f-a11fea552cd5.png)
